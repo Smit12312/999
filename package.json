@@ -16,16 +16,16 @@
     "test": "node test.js",
     "test2": "nodemon index.js"
   },
-  "homepage": "https://github.com/Smit12312/3355",
+  "homepage": "https://github.com/Smit12312/999",
   "author": {
     "name": "GataNina-Li"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Smit12312/3355.git"
+    "url": "git+https://github.com/Smit12312/999.git"
   },
   "bugs": {
-    "url": "https://github.com/Smit12312/3355/issues"
+    "url": "https://github.com/Smit12312/999/issues"
   },
   "license": "GPL-3.0-or-later",
   "dependencies": {
